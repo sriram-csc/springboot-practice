@@ -1,0 +1,1 @@
+HTTP is used as a common language between the servers to communicate , At CRUD operations Create is similar to POST method , Read is similar to GET method , Update is similar to PATCH nd PUT here PUT entirely replaces where PATCH modify the database , Delete is same as DELETE method Every methods have many commands which had been practiced .This is the overview of chapter2 HTTP
