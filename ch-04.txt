@@ -1,0 +1,1 @@
+Json is a data format which is transmitting data from client to server and vice versa , REST is a set of convention which is used to design api there are 2 parameters path and query while designing api REST is a resource which contains URLS path , HTTP method etc... and practiced json applications
