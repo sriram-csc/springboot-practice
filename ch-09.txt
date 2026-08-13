@@ -1,0 +1,1 @@
+First http request is recieved by tomcat an embedded server it parses accepts the tcp connection creates httpservlet request nd httpservletresponse next dispatcherservlet decidess which http method should handle it and deserialize it after controller gives the correct response again dispatcherservlet comein serialize it nd Tomcat sends the response back
